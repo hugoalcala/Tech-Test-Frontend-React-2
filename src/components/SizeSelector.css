@@ -1,0 +1,54 @@
+.size-selector {
+  text-align: center;
+  padding: 20px;
+}
+
+.buttons-container {
+  margin: 15px 0;
+}
+
+.size-btn {
+  padding: 8px 12px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.size-btn:hover:not(:disabled) {
+  background-color: #f0f0f0;
+  border-color: #333;
+}
+
+.size-btn.active {
+  background-color: #333;
+  color: white;
+}
+
+.size-btn:disabled {
+  background-color: #eee;
+  color: #999;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.message {
+  font-size: 16px;
+  margin-top: 15px;
+  color: #666;
+}
+
+.clear-btn {
+  display: block;
+  margin: 15px auto 0;
+  padding: 8px 16px;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.clear-btn:hover {
+  background-color: #ff5252;
+}

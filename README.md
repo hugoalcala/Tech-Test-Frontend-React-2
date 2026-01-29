@@ -1,154 +1,31 @@
-# **Aitaca Frontend Developer Test**
+Size Selector Component
+What I did
 
-## **Context**
+I created a React component that allows users to select a product size. The component displays five buttons with the available sizes (XS, S, M, L, XL), and only one size can be selected at a time. The XL size is disabled for the user.
 
-We are looking for a motivated **Frontend Developer Intern** to join our team at **Aitaca**.
+How to run the project
 
-The goal is to evaluate your **React fundamentals**, your ability to work with **component state**, and how you approach a small UI problem.
+To run the project, install the required dependencies and start the development server. Once it is running, open your browser at http://localhost:5173
+ to see the component in action.
 
-A **basic React project is already set up in this repository**, so you can focus entirely on the task.
+Project structure
 
-⏱️ **Estimated time:** 30–60 minutes
+The project is organized with a components folder that contains the SizeSelector component and its corresponding CSS file. The App component is responsible for integrating the SizeSelector, while main and global style files handle application setup and base styling.
 
----
+Implemented features
 
-## **General Instructions**
+The component displays five buttons to select sizes. When a button is clicked, it becomes selected and a message appears saying “Selected size: X”. If no size is selected, the message “Please select a size” is shown. The XL button is disabled and visually differentiated.
 
-1. **Fork** this repository to your GitHub account.
-2. Implement the tasks described below.
-3. Commit your changes (at least **1–2 commits**).
-4. Reply to the email where you received this test with a link to your forked repository.
+A “Clear selection” button appears once a size has been selected, allowing the user to reset the selection. Hover effects were added to the buttons to make it clearer that they are interactive.
 
----
+Technical decisions
 
-## **Objective**
+The implementation was kept simple and straightforward. React’s useState hook is used to manage the currently selected size. The component is implemented as a functional component with the logic directly integrated, keeping the code readable and easy to follow.
 
-Your task is to build a small **Size Selector** feature using **React**.
+Styling is handled in a separate CSS file rather than inline styles. This keeps the JSX clean and makes future style changes easier. The CSS is minimal and focused only on what is necessary for the design.
 
-The feature simulates a simplified e-commerce interaction where a user selects a product size.
+Conditional rendering is used for the clear button so it only appears when a size has been selected, improving the overall user experience.
 
----
+Time spent
 
-## **Core Task**
-
-### **Size Selector Component**
-
-Create a React component called **`SizeSelector`**.
-
----
-
-### **Data**
-
-Use the following list of sizes:
-
-```js
-const sizes = ["XS", "S", "M", "L", "XL"];
-```
-
----
-
-### **UI Requirements**
-
-- Display the sizes as **buttons**
-- Show a title above the buttons:
-
-```
-Select your size
-```
-
----
-
-### **Selection Logic**
-
-- Only **one size** can be selected at a time
-- Clicking a size selects it
-- Clicking another size updates the selection
-
----
-
-### **State Message**
-
-- When **no size** is selected, display:
-
-```
-Please select a size
-```
-
-- When a size **is selected**, display:
-
-```
-Selected size: M
-```
-
-(Replace `M` with the selected size.)
-
----
-
-### **Disabled Size**
-
-- The size **"XL" must be disabled**
-- Disabled sizes:
-  - Must not be clickable
-  - Should look visually different (basic styling is enough)
-
----
-
-## **Project Structure**
-
-Please follow this structure:
-
-```
-src/
- ├─ components/
- │   └─ SizeSelector.jsx
- ├─ App.jsx
- └─ main.jsx
-```
-
----
-
-## **Technical Requirements**
-
-✔ Use **React with functional components**  
-✔ Use **`useState`** for state management  
-✔ No external libraries (besides React)  
-✔ Styling can be **basic CSS or inline styles**  
-✔ JavaScript only (no TypeScript required)
-
----
-
-## **Bonus Tasks (Optional)**
-
-✔ Add a **“Clear selection”** button  
-✔ Add a **hover effect** for enabled buttons  
-✔ Show a message if the user tries to click the disabled size  
-
----
-
-## **Evaluation Criteria**
-
-✅ React Basics  
-✅ Logic  
-✅ Code Quality  
-✅ UI Feedback  
-
----
-
-## **Questions to Answer**
-
-1️⃣ How long did you spend on the test?  
-2️⃣ What part of the solution are you most proud of?  
-3️⃣ If you had more time, what would you improve or add?
-
----
-
-## **How to Get Started**
-
-```bash
-npm install
-npm run dev
-```
-
----
-
-## **Good Luck!** 🚀
+Approximately 35 minutes were spent completing the component, including styles and additional features.
